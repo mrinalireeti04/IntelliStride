@@ -1,3 +1,14 @@
+---
+title: IntelliStride AI
+emoji: 👟
+colorFrom: blue
+colorTo: green
+sdk: streamlit
+sdk_version: 1.42.0
+app_file: app/streamlit_app.py
+pinned: false
+---
+
 # IntelliStride: AI Smart-Shoe System 👟
 
 IntelliStride is an intelligent smart-shoe system designed to enhance user safety through **terrain classification**, **fall detection**, and **sensor-driven biomechanical insights**. It integrates deep learning algorithms and multiple rule-based heuristic alerts, making it ideal for monitoring the well-being of the elderly, visually impaired, or individuals requiring continuous gait analysis.
